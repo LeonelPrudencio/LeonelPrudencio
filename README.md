@@ -26,10 +26,11 @@ Formulo problemas en lenguaje matemático, los resuelvo computacionalmente y com
 
 | Periodo | Formación y experiencia |
 |:--|:--|
-| **2026 – actualidad** | Docente de Estadística, ESINTEC Institute: aprendizaje con datos de distintas áreas profesionales |
+| **2027 – actualidad** | Académico del Departamento de Matemáticas, Universidad Centroamericana José Simeón Cañas |
 | **En curso** | Maestría en Ciencias Computacionales y Matemáticas Aplicadas, UNIR (sede México) |
+| **2026** | Docente de Estadística, ESINTEC Institute: aprendizaje con datos de distintas áreas profesionales |
 | **2025** | Investigador, Universidad Francisco Gavidia (Centro de Modelaje Matemático / ICTI): pronóstico de series temporales, modelado y optimización |
-| **2024 – actualidad** | Docente de Matemáticas en Bachillerato |
+| **2024 – 2026** | Docente de Matemáticas en Bachillerato |
 | **2024** | Licenciatura en Matemáticas, Universidad de El Salvador; especialización en métodos avanzados de regresión y clasificación |
 
 ## Investigación y producción

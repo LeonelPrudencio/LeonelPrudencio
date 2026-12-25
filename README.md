@@ -35,7 +35,7 @@ Formulo problemas en lenguaje matemático, los resuelvo computacionalmente y com
 
 ## Investigación y producción
 
-**Tesis de maestría (en curso):** *Análisis comparativo de metaheurísticas para la resolución del problema de ruteo de vehículos con restricciones de capacidad utilizando instancias benchmark.*
+**Tesis de maestría:** *Análisis comparativo de metaheurísticas para la resolución del problema de ruteo de vehículos con restricciones de capacidad utilizando instancias benchmark.*
 
 **Líneas de interés:** optimización combinatoria y metaheurísticas · métodos numéricos · sistemas dinámicos · series temporales · aprendizaje automático · educación matemática.
 

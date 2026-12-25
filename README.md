@@ -65,11 +65,6 @@ Formulo problemas en lenguaje matemático, los resuelvo computacionalmente y com
 | [**Población de México**](https://github.com/LeonelPrudencio/metodos-numericos-poblacion-mexico) | Diferenciación numérica e interpolación de Lagrange sobre datos del INEGI | MATLAB | Académico |
 | [**EDO con condición inicial aleatoria**](https://github.com/LeonelPrudencio/ecuacion-condicion-inicial-aleatoria-montecarlo-python) | Solución analítica frente a simulación Monte Carlo | Python, NumPy, SymPy | Académico |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/LeonelPrudencio/modelado-sistemas-dinamicos-matlab-simulink/main/results/atractores1.jpeg" width="48%" alt="Atractores en 3D para distintos valores del parámetro">
-  <img src="https://raw.githubusercontent.com/LeonelPrudencio/modelado-sistemas-dinamicos-matlab-simulink/main/results/dagrama_telarania.jpeg" width="42%" alt="Diagrama de telaraña de un mapa discreto">
-</p>
-
 ### Estadística, aprendizaje automático y datos
 
 | Proyecto | Problema y método | Herramientas | Tipo |
